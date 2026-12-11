@@ -1,0 +1,7 @@
+{
+    "bool"   : "footBool",
+    "test"   : "StringiFy",
+    "txtNum" : "Txtnumber1994",
+    "val"    : [9,8,7,6,5,4,3,2,1],
+    "obj"    : { "name" : "UseName", "surName" : "UserSurname", "birthday" : "1993" }
+}

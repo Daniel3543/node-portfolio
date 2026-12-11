@@ -1,0 +1,6 @@
+npm init -y
+type null > lesson.doc
+mkdir folder_one
+cd folder_one
+
+

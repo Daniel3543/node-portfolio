@@ -1,0 +1,12 @@
+{
+  "course": "Node.js 2026",
+  "sprints": 12,
+  "tasks": 19,
+  "array": [
+    "BMW",
+    "Mazda",
+    "Mercedes-Benz",
+    "Volvo",
+    "Hyundai"
+  ]
+}

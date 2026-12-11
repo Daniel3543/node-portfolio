@@ -1,0 +1,14 @@
+fs.readFileSync()  > Ստանալ Ֆայլ Սիստեմից,
+fs.writeFileSync() > Պատրաստել Ֆայլ Սիստեմում,
+
+flag : "r"  > 1 Անգամ;
+flag : "r+" > Մշտապես;
+
+flag : "w"  > 1 Անգամ;
+flag : "wx" > 1 Անգամ, 2րդ անգամ Սխալ;
+flag : "a"  > 1 Անգամ;
+flag : "a+" > Մշտապես;
+flag : "ax" > 1 Անգամ, 2րդ Անգամ Սխալ;
+
+writeFileSync() > JSON, Csv, Js, HTML, Css և այլն;
+Csv > Exel;
